@@ -1,16 +1,10 @@
 # DEVELOPPEMENT FULL STACK AVEC JAVA | S7 2024-25 | PROJET
 
-***
-
 ## OBJECTIFS
-
-***
 
 # Créer un Hub des Outils et Plateformes pour les Enseignements [HOPE]
 
 ## VOLET FONCTIONNEL
-
-***
 
 Dans chacune des activités pédagogiques (cours, TP, projet…) les enseignants utilisent des outils et/ou plateformes. Afin de faciliter et surtout d'homogénéiser les usages et pratiques, vous êtes sollicités pour remplacer le fichier Excel existant par une application Web (réf le fichier Excel "HOPE_Excel.xlsx" fourni avec les instructions du projet).
 Dans le fichier vous trouverez l'ensemble des données disponibles dans le système existant. A minima toutes ces données doivent être intégrées dans la nouvelle application. **Vous pouvez proposer de nouveaux champs si vous le souhaitez.**
